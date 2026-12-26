@@ -1,201 +1,244 @@
 <!doctype html>
-<html lang="hi-Latn">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f4664f">
-<meta name="robots" content="noindex, nofollow, noimageindex">
-<meta name="format-detection" content="telephone=no">
-<title>Juie, ye tumhare liye 🎁</title>
-<meta name="description" content="Ek chhota sa birthday surprise.">
-<meta property="og:type" content="website"><meta property="og:title" content="Juie, ye tumhare liye 🎁"><meta property="og:description" content="Tap karke gift kholo ✨"><meta property="og:url" content="https://harshshukla-git.github.io/for-juie/"><meta property="og:image" content="https://harshshukla-git.github.io/for-juie/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Kalam:wght@400;700&family=Noto+Serif+Devanagari:wght@500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap">
-<style>
-:root{--ink:#241f3d;--soft:#5d5675;--cream:#fff8ec;--coral:#f4664f;--sun:#ffd05c;--mint:#c9efdf;--lilac:#e2d8ff;--sky:#cfeaf8;--rose:#ffdcd5;--night:#1d1838;--serif:'Playfair Display','Noto Serif Devanagari',Georgia,serif;--hand:'Kalam','Noto Serif Devanagari',cursive}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;background:#f3e7d8}
-html.locked,html.locked body{overflow:hidden}
-body{margin:0;color:var(--ink);font:400 17px/1.62 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
-main{max-width:480px;margin:auto;overflow:hidden;background:var(--cream);box-shadow:0 0 90px rgba(60,35,60,.16)}
-.pg{position:relative;isolation:isolate;min-height:100svh;padding:64px 28px;display:flex;flex-direction:column;justify-content:center;background:var(--bg);overflow:hidden}
-.photo-pg{justify-content:flex-start;padding-top:0;padding-bottom:52px}
-.photo{position:relative;margin:0 -28px;flex:none;z-index:-1}
-.photo img{display:block;width:100%;aspect-ratio:var(--ar,43/54);object-fit:cover;object-position:var(--op,center)}
-.photo::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:46%;background:linear-gradient(to top,var(--bg) 4%,transparent)}
-.over{margin-top:-74px}
-h1,h2{font-family:var(--serif);font-weight:800;letter-spacing:-.03em;margin:0;text-wrap:balance}
-h1{font-size:clamp(3.6rem,17.6vw,5.1rem);line-height:.93}
-h2{font-size:clamp(2.7rem,13vw,3.6rem);line-height:1}
-.c{color:var(--coral)} .mid{text-align:center}
-p{margin:16px 0 0;text-wrap:pretty}
-.soft{color:var(--soft)}
-.tag{align-self:flex-start;display:inline-block;margin-bottom:14px;padding:4px 14px 2px;border-radius:99px;background:var(--sun);font:700 1.02rem/1.6 var(--hand);transform:rotate(-2deg)}
-.mid .tag{align-self:center}
-.hand{font-family:var(--hand);line-height:1.5}
-.big{font:600 1.42rem/1.42 var(--serif);letter-spacing:-.01em}
-.pill{position:absolute;z-index:1;padding:5px 15px 3px;border-radius:99px;background:#fff;font:700 1.05rem/1.6 var(--hand);box-shadow:0 8px 22px rgba(36,31,61,.2);transform:rotate(var(--r,-5deg))}
-.deco{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
-.night{color:#fff;--soft:#cbc4e6}
-.night .c{color:var(--sun)}
-/* gift */
-.cover{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;color:#fff;text-align:center;background:var(--coral);transition:opacity .7s ease .55s,visibility 0s linear 1.25s;overflow:hidden}
-.cover.open{opacity:0;visibility:hidden}
-html:not(.js) .cover{display:none}
-.gift{position:relative;display:block;width:190px;height:196px;margin-bottom:34px;animation:nudge 2.6s ease-in-out infinite}
-.box{position:absolute;left:14px;right:14px;bottom:0;height:120px;border-radius:8px 8px 22px 22px;background:linear-gradient(90deg,transparent 41%,#fff 41% 59%,transparent 59%),var(--sun);box-shadow:0 30px 50px rgba(120,25,15,.3)}
-.lid{position:absolute;left:0;right:0;top:40px;height:42px;border-radius:12px;background:linear-gradient(90deg,transparent 42%,#fff 42% 58%,transparent 58%),#ffdd83;transition:transform .8s cubic-bezier(.2,.8,.3,1),opacity .6s .2s}
-.lid::before,.lid::after{content:'';position:absolute;bottom:40px;width:46px;height:34px;border:10px solid #fff}
-.lid::before{right:50%;border-radius:50% 50% 4px 50%}.lid::after{left:50%;border-radius:50% 50% 50% 4px}
-.open .gift{animation:none}.open .lid{transform:translate(50px,-170px) rotate(38deg);opacity:0}
-@keyframes nudge{0%,72%,100%{transform:rotate(0)}78%{transform:rotate(-4deg)}84%{transform:rotate(4deg)}90%{transform:rotate(-3deg)}95%{transform:rotate(2deg)}}
-.cover b{font:800 clamp(3rem,14vw,4rem)/1 var(--serif);letter-spacing:-.03em}
-.cover .hand{margin-top:22px;font-size:1.3rem}
-.couplet{font:600 clamp(1.55rem,7.4vw,2.05rem)/1.65 var(--serif)}
-.sign{margin-top:14px;color:var(--coral);font:700 1.45rem/1.5 var(--hand)}
-.night .sign{color:var(--sun)}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:44px}
-.stats div{padding:16px 8px 14px;border:1px solid rgba(255,255,255,.2);border-radius:22px;background:rgba(255,255,255,.07);line-height:1.3;color:var(--soft);font-size:.95rem}
-.stats b{display:block;color:var(--sun);font:800 2.3rem/1.1 var(--serif)}
-.shlok{margin-top:32px;font:600 clamp(1.18rem,5.4vw,1.42rem)/2 var(--serif)}
-.shlok span{display:block}.shlok span:nth-child(2n):not(:last-child){margin-bottom:12px}
-.letter{padding:34px 26px 28px;border-radius:26px;background:#fff;box-shadow:0 22px 54px rgba(120,60,50,.15);font-size:1.03rem}
-.letter p:first-child{margin-top:0}
-.map{position:relative;height:122px;margin:26px 0 0}
-.map svg{position:absolute;inset:0;width:100%;height:100%}
-.map path{fill:none;stroke:var(--coral);stroke-width:2.5;stroke-dasharray:2 8;stroke-linecap:round}
-.map span{position:absolute;transform:translate(-50%,-8px);font-size:.76rem;font-weight:700;text-align:center;white-space:nowrap;line-height:1.3}
-.map span::before{content:'';display:block;width:16px;height:16px;margin:0 auto 4px;border-radius:50%;background:var(--coral);border:4px solid #fff;box-shadow:0 3px 9px rgba(36,31,61,.28)}
-.map span:last-child::before{background:#6b4fd0;width:22px;height:22px;margin-top:-3px}
-.quote{margin-top:26px;padding:22px 22px 20px;border-radius:24px;background:#fff;box-shadow:0 14px 34px rgba(36,31,61,.09)}
-.cards{display:grid;gap:14px;margin-top:28px}
-.cards div{padding:18px 20px;border-radius:24px;background:#fff;box-shadow:0 12px 30px rgba(36,31,61,.08);display:grid;grid-template-columns:46px 1fr;column-gap:14px;align-items:center;line-height:1.45;color:var(--soft)}
-.cards i{grid-row:span 2;font:normal 2rem/1 sans-serif;text-align:center}
-.cards b{color:var(--ink);font:700 1.35rem/1.25 var(--serif)}
-/* cake */
-.cake{display:block;margin:34px auto 0}
-.cake-art{position:relative;display:block;width:250px;height:224px;margin:auto}
-.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:16px 16px 8px 8px}
-.t1{bottom:88px;width:150px;height:66px;background:radial-gradient(circle at 50% 0,#fff 0 10px,transparent 10.6px) 0 0/25px 26px repeat-x,#ffab99}
-.t2{bottom:14px;width:215px;height:76px;background:radial-gradient(circle at 50% 0,#fff 0 11px,transparent 11.6px) 0 0/26.9px 28px repeat-x,var(--coral)}
-.plate{position:absolute;left:0;right:0;bottom:0;height:15px;border-radius:99px;background:#fff;box-shadow:0 14px 28px rgba(54,38,73,.18)}
-.cn{position:absolute;bottom:153px;width:10px;height:38px;margin-left:-5px;border-radius:4px 4px 0 0;background:repeating-linear-gradient(135deg,#b9a3ff 0 5px,#fff 5px 9px)}
-.cn:nth-of-type(1){left:35%}.cn:nth-of-type(2){left:50%;height:47px}.cn:nth-of-type(3){left:65%}
-.cn::before{content:'';position:absolute;left:50%;bottom:calc(100% + 2px);width:14px;height:22px;margin-left:-7px;border-radius:50%/68% 68% 32% 32%;background:radial-gradient(circle at 50% 75%,#fff6c9 0 22%,#ffc93f 52%,#ff8a3d);box-shadow:0 0 22px 7px rgba(255,190,50,.5);transform-origin:50% 100%;animation:fl .9s ease-in-out infinite alternate;transition:opacity .3s}
-.cn:nth-of-type(2)::before{animation-delay:-.4s}.cn.out::before{opacity:0}
-@keyframes fl{from{transform:rotate(-3deg)}to{transform:scale(.92,1.08) rotate(3deg)}}
-.cake-text{display:block;min-height:3em;margin-top:18px;color:var(--coral);font:700 1.28rem/1.5 var(--hand);text-wrap:balance}
-.finalline{margin-top:34px;font:700 clamp(1.5rem,8vw,2.25rem)/1.5 var(--serif);text-wrap:balance}
-.again{align-self:center;margin-top:34px;padding:12px 22px;border-radius:99px;background:rgba(255,255,255,.14);font-weight:700}
-.bar{position:fixed;z-index:20;top:0;left:0;height:4px;width:100%;background:var(--sun);transform:scaleX(0);transform-origin:0 0}
-.conf{position:fixed;z-index:40;pointer-events:none;top:-30px;width:9px;height:15px;animation:fall 1.9s cubic-bezier(.3,.6,.5,1) forwards}
-@keyframes fall{75%{opacity:1}to{transform:translate3d(var(--x),110vh,0) rotate(720deg);opacity:0}}
-.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.3,1)}
-.js .rv.in{opacity:1;transform:none}.js .tag.rv.in{transform:rotate(-2deg)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
-</style>
-<script>document.documentElement.classList.add('js','locked')</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff8ef" />
+  <meta name="description" content="A cheerful birthday surprise for Juie, made with warm wishes by Harsh Shukla." />
+  <meta name="robots" content="noindex, nofollow, noimageindex" />
+  <meta property="og:type" content="website" /><meta property="og:title" content="Juie, ye tumhare liye 🎁" /><meta property="og:description" content="Tap karke gift kholo ✨" />
+  <meta property="og:url" content="https://harshshukla-git.github.io/for-juie/" /><meta property="og:image" content="https://harshshukla-git.github.io/for-juie/preview.png" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+  <title>For Juie · Happy Birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Serif+Devanagari:wght@500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" />
+  <style>
+    :root { --ink:#25213b; --muted:#6e6885; --paper:#fffaf3; --coral:#f66d58; --yellow:#ffd56a; --mint:#a9e5d1; --lilac:#d9ccff; --blue:#9ed9f2; --pink:#ffd1d0; --shadow:0 24px 70px rgba(54,38,73,.14); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:'DM Sans',system-ui,sans-serif; overflow-x:hidden; }
+    button { font:inherit; }
+    .site { min-height:100svh; position:relative; }
+    .topbar { position:fixed; z-index:10; top:0; left:0; right:0; display:flex; align-items:center; justify-content:space-between; padding:16px max(20px, calc((100vw - 980px)/2)); background:linear-gradient(180deg,rgba(255,250,243,.96),rgba(255,250,243,.72),transparent); pointer-events:none; }
+    .brand { pointer-events:auto; }
+    .brand { display:flex; gap:9px; align-items:center; font-weight:700; letter-spacing:.02em; }
+    .brand-mark { display:grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--coral); color:white; box-shadow:0 6px 18px rgba(246,109,88,.32); }
+    main { max-width:980px; margin:auto; }
+    .page { min-height:100svh; padding:100px 22px 68px; display:grid; place-items:center; position:relative; isolation:isolate; }
+    .page-inner { width:min(100%,760px); position:relative; }
+    .hero { background:radial-gradient(circle at 80% 10%,#fff0b7 0 10%,transparent 27%),radial-gradient(circle at 12% 90%,#ffc9c2 0 8%,transparent 24%),var(--paper); }
+    .hero .page-inner { text-align:center; }
+    .eyebrow { color:var(--coral); font-weight:700; letter-spacing:.13em; text-transform:uppercase; font-size:.74rem; }
+    h1,h2 { font-family:'Playfair Display','Noto Serif Devanagari',Georgia,serif; margin:14px 0; line-height:.98; letter-spacing:-.035em; }
+    h1 { font-size:clamp(3.7rem,15vw,8rem); }
+    h2 { font-size:clamp(2.65rem,8vw,5rem); }
+    p { font-size:clamp(1rem,2.2vw,1.15rem); line-height:1.65; margin:14px 0; color:var(--muted); }
+    .lede { max-width:590px; margin:24px auto 0; }
+    .accent { color:var(--coral); }
+    .hero-card { margin:35px auto 0; max-width:575px; padding:26px 24px; background:rgba(255,255,255,.76); border:1px solid rgba(37,33,59,.08); border-radius:28px; box-shadow:var(--shadow); }
+    .portrait-wrap { width:min(68vw,245px); aspect-ratio:1/1; margin:24px auto 0; padding:8px; border-radius:50%; background:linear-gradient(135deg,var(--coral),var(--yellow),var(--mint)); box-shadow:0 18px 36px rgba(54,38,73,.16); transform:rotate(-3deg); }
+    .portrait { width:100%; height:100%; display:block; object-fit:cover; object-position:center 22%; border-radius:50%; border:5px solid rgba(255,255,255,.94); transform:rotate(3deg); }
+    .couplet { font-family:'Playfair Display','Noto Serif Devanagari',Georgia,serif; font-size:clamp(1.25rem,3.8vw,1.75rem); line-height:1.45; color:var(--ink); }
+    .sanskrit { position:relative; margin:30px auto 0; max-width:680px; padding:44px 24px 26px; border-radius:30px; background:linear-gradient(145deg,#fffdf7,#fff1db); border:1px solid rgba(246,109,88,.24); color:var(--ink); font-family:'Playfair Display','Noto Serif Devanagari',Georgia,serif; font-size:clamp(1.08rem,3vw,1.38rem); line-height:1.75; box-shadow:0 18px 42px rgba(54,38,73,.12); }
+    .sanskrit::before { content:'✦  शुभाशीष  ✦'; position:absolute; top:14px; left:50%; transform:translateX(-50%); color:var(--coral); font-family:'DM Sans',system-ui,sans-serif; font-size:.72rem; font-weight:700; letter-spacing:.12em; white-space:nowrap; }
+    .sanskrit::after { content:'❦'; position:absolute; right:18px; bottom:10px; color:var(--coral); font-size:1.3rem; }
+    .sign { margin-top:15px; color:var(--coral); font-weight:700; }
+    .next { display:inline-flex; align-items:center; gap:9px; margin-top:28px; padding:13px 18px; border:0; border-radius:999px; color:white; background:var(--ink); cursor:pointer; box-shadow:0 10px 22px rgba(37,33,59,.16); }
+    .next:hover { transform:translateY(-2px); }
+    .note { font-size:.85rem; color:var(--muted); margin-top:18px; }
+    .photo-credit { font-size:.72rem; color:#9a93a6; margin:8px auto 0; max-width:420px; }
+    .shape { position:absolute; z-index:-1; border-radius:999px; opacity:.9; animation:float 6s ease-in-out infinite; }
+    .shape.s1 { width:90px;height:90px; background:var(--yellow); left:5%;top:18%; transform:rotate(18deg); }
+    .shape.s2 { width:56px;height:56px; background:var(--mint); right:8%;top:24%; animation-delay:-2s; }
+    .shape.s3 { width:42px;height:42px; background:var(--lilac); right:12%;bottom:15%; animation-delay:-4s; }
+    @keyframes float { 50%{transform:translateY(-12px) rotate(24deg)} }
+    .band { background:#fff; }
+    .split { display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:center; }
+    .kicker { display:inline-flex; padding:8px 12px; border-radius:999px; background:var(--yellow); font-size:.82rem; font-weight:700; }
+    .illustration { min-height:310px; border-radius:36px; position:relative; overflow:hidden; display:grid; place-items:center; background:var(--mint); box-shadow:var(--shadow); }
+    .illustration.lilac { background:var(--lilac); }
+    .journey-photo { position:absolute; left:62%; top:50%; width:132px; height:174px; transform:translate(-50%,-50%) rotate(-2deg); object-fit:cover; object-position:center 18%; border:8px solid rgba(255,255,255,.94); border-radius:22px; box-shadow:0 14px 26px rgba(37,33,59,.16); }
+    .illustration.coral { background:#ffb8a6; }
+    .illustration.blue { background:var(--blue); }
+    .music-photo-wrap { position:absolute; left:50%; top:50%; width:168px; height:168px; transform:translate(-50%,-50%); padding:8px; border:12px solid rgba(255,255,255,.76); border-radius:50%; background:rgba(255,255,255,.23); box-shadow:0 10px 22px rgba(37,33,59,.1); }
+    .music-photo-wrap img { width:100%; height:100%; display:block; object-fit:cover; object-position:center 26%; border-radius:50%; }
+    .music-note { position:absolute; right:-9px; bottom:3px; display:grid; place-items:center; width:42px; height:42px; border-radius:50%; background:var(--ink); color:#fff; font-size:1.55rem; box-shadow:0 8px 16px rgba(37,33,59,.2); }
+    .golden-photos { display:block; padding:22px; }
+    .golden-photos .photo-frame { position:absolute; width:68%; height:78%; padding:6px; border-radius:18px; background:#fff; box-shadow:0 14px 24px rgba(37,33,59,.18); }
+    .golden-photos .photo-frame img { width:100%; height:100%; display:block; object-fit:cover; border-radius:13px; }
+    .golden-photos .photo-one { left:16%; top:11%; transform:rotate(-5deg); }
+    .art-ring { width:180px;height:180px;border:18px solid rgba(255,255,255,.76);border-radius:50%; display:grid; place-items:center; font-size:5rem; background:rgba(255,255,255,.23); transform:rotate(-8deg); }
+    .art-sticker { position:absolute; padding:10px 14px; border-radius:16px; background:#fff; font-weight:700; box-shadow:0 12px 22px rgba(37,33,59,.13); transform:rotate(7deg); }
+    .sticker-a { top:24px; left:20px; } .sticker-b { bottom:26px; right:18px; transform:rotate(-8deg); }
+    .big-number { font-family:'Playfair Display','Noto Serif Devanagari',Georgia,serif; font-size:7rem; line-height:1; color:white; text-shadow:0 5px rgba(37,33,59,.08); }
+    .quote { border-left:4px solid var(--coral); padding-left:16px; margin:24px 0; font-size:1.15rem; color:var(--ink); }
+    .wish-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:24px; }
+    .wish { padding:17px; border-radius:20px; background:var(--paper); border:1px solid rgba(37,33,59,.08); }
+    .wish strong { display:block; font-family:'Playfair Display','Noto Serif Devanagari',Georgia,serif; font-size:1.24rem; margin-bottom:5px; }
+    .wish span { color:var(--muted); font-size:.9rem; line-height:1.4; }
+    .journey-card { margin:20px 0 4px; padding:17px 18px 15px; border-radius:24px; background:linear-gradient(145deg,#e8e0ff,#d9ccff); border:1px solid rgba(120,92,205,.18); box-shadow:0 14px 28px rgba(54,38,73,.1); overflow:hidden; }
+    .journey-card .journey-label { display:block; margin-bottom:7px; color:var(--ink); font-size:.74rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+    .route-map { position:relative; height:142px; margin:0 -3px; }
+    .route-map svg { position:absolute; inset:10px 0 18px; width:100%; height:calc(100% - 28px); overflow:visible; }
+    .route-map path { fill:none; stroke:#fff; stroke-width:5; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:8 9; opacity:.96; }
+    .route-stop { position:absolute; transform:translate(-50%,-50%); display:flex; flex-direction:column; align-items:center; gap:5px; color:var(--ink); font-size:.68rem; font-weight:700; white-space:nowrap; }
+    .route-stop::before { content:''; width:15px; height:15px; border-radius:50% 50% 50% 0; background:var(--coral); border:3px solid #fff; box-shadow:0 4px 8px rgba(54,38,73,.16); transform:rotate(-45deg); }
+    .route-stop span { background:rgba(255,255,255,.78); padding:3px 6px; border-radius:8px; }
+    .route-stop.s1 { left:7%; top:72%; } .route-stop.s2 { left:26%; top:35%; } .route-stop.s3 { left:46%; top:72%; } .route-stop.s4 { left:65%; top:28%; } .route-stop.s5 { left:82%; top:70%; } .route-stop.s6 { left:96%; top:25%; }
+    .route-stop.s6::before { background:#5f4bb6; }
+    .page-footer { position:absolute; bottom:20px; left:0; right:0; text-align:center; font-size:.8rem; color:#9690a8; }
+    .dots { position:fixed; z-index:9; right:16px; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; gap:9px; }
+    .dot { width:9px; height:9px; padding:0; border:0; border-radius:50%; background:#d5cfda; cursor:pointer; transition:.2s; }
+    .dot.active { background:var(--coral); transform:scale(1.4); }
+    .confetti { position:fixed; pointer-events:none; z-index:40; width:9px; height:15px; top:-30px; animation:fall 1.6s cubic-bezier(.2,.8,.3,1) forwards; }
+    @keyframes fall { to { transform:translate3d(var(--x),110vh,0) rotate(720deg); opacity:0; } }
+    .final { background:radial-gradient(circle at 80% 18%,#ffe8a4,transparent 24%),radial-gradient(circle at 12% 82%,#b8ecdb,transparent 24%),#fff7ed; text-align:center; }
+    .final .page-inner { max-width:740px; }
+    .final h2 { max-width:650px; margin-left:auto; margin-right:auto; }
+    .signature { margin-top:28px; font-family:'Playfair Display','Noto Serif Devanagari',Georgia,serif; font-size:1.4rem; color:var(--ink); }
+    .tiny { font-size:.78rem; color:#8e879d; }
+    .received-card { max-width:680px; margin:30px auto 0; padding:24px 22px; text-align:left; border-radius:26px; background:rgba(255,255,255,.8); border:1px solid rgba(37,33,59,.08); box-shadow:0 14px 32px rgba(54,38,73,.1); }
+    .received-label { display:block; margin-bottom:12px; color:var(--coral); font-size:.74rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; }
+    .received-card p { margin:12px 0; font-size:.98rem; }
+    .ganesha-badge { display:inline-flex; align-items:center; gap:8px; margin:18px auto 0; padding:9px 15px; border-radius:999px; background:rgba(255,255,255,.78); color:var(--coral); border:1px solid rgba(246,109,88,.2); font-size:.86rem; font-weight:700; box-shadow:0 8px 20px rgba(54,38,73,.08); }
+    @media (max-width:700px) { .topbar { padding:12px 16px; } .brand { font-size:.9rem; } .page { padding:88px 20px 58px; } .split { grid-template-columns:1fr; gap:24px; } .split .illustration { order:-1; min-height:220px; } .wish-grid { grid-template-columns:1fr; } .dots { right:9px; } .hero-card { padding:22px 18px; } .route-map { height:165px; } .route-stop { font-size:.6rem; } .route-stop.s1 { left:7%; } .route-stop.s2 { left:25%; } .route-stop.s3 { left:43%; } .route-stop.s4 { left:61%; } .route-stop.s5 { left:77%; } .route-stop.s6 { left:91%; } }
+
+    /* ---------- layout polish, iPhone first ---------- */
+    html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+    button { -webkit-tap-highlight-color:transparent; }
+    h1,h2,.eyebrow,.lede,.note,.photo-credit,.couplet { text-wrap:balance; }
+    p,.wish span { text-wrap:pretty; }
+    .phone-br { display:none; }
+    .topbar { padding-top:calc(11px + env(safe-area-inset-top)); padding-bottom:11px; background:rgba(255,250,243,.9); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); border-bottom:1px solid rgba(37,33,59,.06); }
+    .sanskrit { text-align:center; padding:50px 24px 30px; line-height:1.9; }
+    .sanskrit::after { right:auto; left:50%; bottom:6px; transform:translateX(-50%); font-size:1rem; }
+    .illustration { min-height:0; height:430px; padding:0; }
+    .photo-card { width:256px; height:320px; padding:8px; border-radius:24px; background:#fff; box-shadow:0 16px 30px rgba(37,33,59,.2); transform:rotate(-2deg); }
+    .photo-card.tilt { transform:rotate(3deg); }
+    .photo-card img { width:100%; height:100%; display:block; object-fit:cover; border-radius:17px; }
+    .golden-photos { display:grid; }
+    .music-photo-wrap { width:290px; height:290px; }
+    .music-photo-wrap img { object-position:center; }
+    .music-note { right:8px; top:8px; bottom:auto; }
+    .art-sticker { font-size:.92rem; white-space:nowrap; }
+    .sticker-a { top:22px; left:16px; transform:rotate(-4deg); }
+    .sticker-b { bottom:22px; right:16px; transform:rotate(-4deg); }
+    .route-map { height:128px; margin:0; }
+    .route-map svg { inset:0; width:100%; height:100%; }
+    .route-map path { stroke-width:3.5; }
+    .route-stop { transform:translate(-50%,-8px); }
+    .route-stop.s1 { left:9%; top:66%; } .route-stop.s2 { left:26%; top:24%; } .route-stop.s3 { left:43%; top:66%; } .route-stop.s4 { left:60%; top:24%; } .route-stop.s5 { left:77%; top:66%; } .route-stop.s6 { left:91%; top:24%; }
+    .split .wish-grid { grid-template-columns:1fr; }
+    .masti h2 { font-size:clamp(2.15rem,7vw,4.2rem); line-height:1.08; }
+    @media (min-width:701px) { .page-inner.split { width:min(100%,880px); gap:44px; } .split h2 { font-size:clamp(2.65rem,6vw,4.2rem); } }
+    @media (max-width:700px) {
+      .phone-br { display:inline; } .wide-br { display:none; }
+      .topbar { padding-left:16px; padding-right:16px; }
+      .brand { font-size:.86rem; white-space:nowrap; } .brand-mark { width:30px; height:30px; }
+      .dots { top:calc(11px + env(safe-area-inset-top)); right:10px; height:30px; transform:none; flex-direction:row; align-items:center; gap:0; z-index:11; }
+      .dot { width:14px; height:30px; background:radial-gradient(circle,#cfc8d6 0 3px,transparent 3.6px); }
+      .dot.active { background:radial-gradient(circle,var(--coral) 0 4.5px,transparent 5.1px); transform:none; }
+      .page { padding:calc(84px + env(safe-area-inset-top)) 20px 64px; }
+      .eyebrow { font-size:.7rem; letter-spacing:.1em; line-height:1.7; }
+      .shape.s1 { width:52px; height:52px; left:-14px; top:200px; }
+      .shape.s2 { width:36px; height:36px; right:12px; top:150px; }
+      .shape.s3 { width:30px; height:30px; right:14px; bottom:215px; }
+      .portrait-wrap { width:min(70vw,270px); }
+      .sanskrit { padding:50px 14px 34px; }
+      .split .illustration { min-height:0; height:350px; }
+      .photo-card { width:200px; height:250px; }
+      .music-photo-wrap { width:226px; height:226px; }
+      .art-sticker { font-size:.84rem; padding:8px 12px; }
+      .sticker-a { top:16px; left:12px; } .sticker-b { bottom:16px; right:12px; }
+      .route-map { height:128px; } .journey-card { padding:16px 12px 10px; }
+      .journey-card .journey-label { padding-left:4px; }
+      .couplet { font-size:clamp(1.1rem,5vw,1.4rem); line-height:1.6; }
+      .photo-credit { font-size:.75rem; line-height:1.55; }
+    }
+    @media (max-width:359px) { .dots { display:none; } }
+
+    .received-card .last-line { margin:18px 0 4px; color:var(--coral); font-family:'Playfair Display','Noto Serif Devanagari',Georgia,serif; font-weight:700; font-size:clamp(1.25rem,5.9vw,1.6rem); line-height:1.6; text-align:center; }
+    /* ---------- gift cover, cake, gentle reveals ---------- */
+    .cover { display:none; }
+    .js .cover { position:fixed; inset:0; z-index:30; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; width:100%; padding:24px; border:0; color:var(--ink); text-align:center; cursor:pointer; background:radial-gradient(circle at 82% 12%,#ffe9a8,transparent 38%),radial-gradient(circle at 10% 92%,#ffc9c2,transparent 36%),var(--paper); transition:opacity .7s ease .55s,visibility 0s linear 1.25s; }
+    .js .cover.open { opacity:0; visibility:hidden; pointer-events:none; }
+    .locked { overflow:hidden; }
+    .cover-title { font-family:'Playfair Display','Noto Serif Devanagari',Georgia,serif; font-weight:700; font-size:clamp(2.3rem,10vw,3.6rem); line-height:1.1; letter-spacing:-.03em; }
+    .cover-hint { margin-top:8px; color:var(--coral); font-weight:700; }
+    .gift { position:relative; display:block; width:170px; height:172px; margin-bottom:24px; animation:nudge 2.6s ease-in-out infinite; }
+    .gift-box { position:absolute; left:12px; right:12px; bottom:0; height:104px; border-radius:8px 8px 20px 20px; background:linear-gradient(90deg,transparent 41%,var(--yellow) 41% 59%,transparent 59%),var(--coral); box-shadow:0 24px 40px rgba(246,109,88,.28); }
+    .gift-lid { position:absolute; left:0; right:0; top:38px; height:36px; border-radius:11px; background:linear-gradient(90deg,transparent 42%,#ffe08c 42% 58%,transparent 58%),#ff8472; transition:transform .8s cubic-bezier(.2,.8,.3,1),opacity .6s .2s; }
+    .gift-lid::before,.gift-lid::after { content:''; position:absolute; bottom:34px; width:40px; height:30px; border:9px solid var(--yellow); }
+    .gift-lid::before { right:50%; border-radius:50% 50% 4px 50%; } .gift-lid::after { left:50%; border-radius:50% 50% 50% 4px; }
+    .cover.open .gift { animation:none; }
+    .cover.open .gift-lid { transform:translate(46px,-150px) rotate(38deg); opacity:0; }
+    @keyframes nudge { 0%,72%,100%{transform:rotate(0)} 78%{transform:rotate(-4deg)} 84%{transform:rotate(4deg)} 90%{transform:rotate(-3deg)} 95%{transform:rotate(2deg)} }
+    .js .reveal { opacity:0; transform:translateY(22px); transition:opacity .75s ease,transform .75s cubic-bezier(.2,.8,.3,1); }
+    .js .reveal.seen { opacity:1; transform:none; }
+    .js .portrait-wrap.reveal.seen { transform:rotate(-3deg); }
+    .cake { display:block; margin:30px auto 0; padding:0 10px; border:0; background:none; color:var(--ink); cursor:pointer; }
+    .cake-art { position:relative; display:block; width:220px; height:190px; margin:0 auto; }
+    .tier { position:absolute; left:50%; transform:translateX(-50%); border-radius:16px 16px 8px 8px; }
+    .tier.top { bottom:74px; width:132px; height:58px; background:radial-gradient(circle at 50% 0,#fff 0 9px,transparent 9.6px) 0 0/22px 24px repeat-x,#ffb8a6; }
+    .tier.base { bottom:12px; width:188px; height:66px; background:radial-gradient(circle at 50% 0,#fff 0 10px,transparent 10.6px) 0 0/23.5px 26px repeat-x,var(--coral); }
+    .plate { position:absolute; left:0; right:0; bottom:0; height:13px; border-radius:99px; background:#fff; box-shadow:0 12px 24px rgba(54,38,73,.16); }
+    .candle { position:absolute; bottom:131px; width:9px; height:34px; margin-left:-4.5px; border-radius:4px 4px 0 0; background:repeating-linear-gradient(135deg,var(--lilac) 0 5px,#fff 5px 9px); }
+    .candle:nth-of-type(1) { left:35%; } .candle:nth-of-type(2) { left:50%; height:42px; } .candle:nth-of-type(3) { left:65%; }
+    .candle::before { content:''; position:absolute; left:50%; bottom:calc(100% + 2px); width:13px; height:20px; margin-left:-6.5px; border-radius:50% 50% 50% 50%/68% 68% 32% 32%; background:radial-gradient(circle at 50% 75%,#fff6c9 0 22%,#ffc93f 52%,#ff8a3d); box-shadow:0 0 18px 5px rgba(255,201,63,.5); transform-origin:50% 100%; animation:flicker .9s ease-in-out infinite alternate; transition:opacity .3s; }
+    .candle:nth-of-type(2)::before { animation-delay:-.4s; } .candle:nth-of-type(3)::before { animation-delay:-.7s; }
+    .candle.out::before { opacity:0; }
+    @keyframes flicker { from{transform:scale(1) rotate(-3deg)} to{transform:scale(.92,1.08) rotate(3deg)} }
+    .cake-text { display:block; min-height:3em; line-height:1.5; text-wrap:balance; margin-top:16px; color:var(--coral); font-weight:700; }
+    @media print { .cover,.dots,.next { display:none!important; } .js .reveal { opacity:1!important; transform:none!important; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.001ms!important; transition-duration:.001ms!important; scroll-behavior:auto!important; } }
+  </style>
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="bar" id="bar"></div>
-<!--COVER--><button class="cover" id="cover" data-deco="w"><span class="gift" aria-hidden="true"><span class="box"></span><span class="lid"></span></span><b>Juie, ye<br>tumhare liye.</b><span class="hand" id="hint">Tap karke gift kholo ✨</span></button><!--/COVER-->
-<main>
-<section class="pg photo-pg mid" id="top" style="--bg:#fff8ec">
-  <div class="photo" style="--ar:43/57;--op:50% 40%"><img src="juie.jpg" id="ph1" alt="Juie, hari aur laal saree mein"><span class="pill" style="left:18px;bottom:126px">Lady Don – Deshmukh Ji</span></div>
-  <div class="over"><h1>Happy<br><span class="c">Birthday,</span><br>Juie!</h1>
-  <p class="soft">Narayan tumhe hamesha khush, healthy aur smiling rakhein. 2027 tumhare liye dher saari happiness, peace aur celebration lekar aaye.</p></div>
-</section>
-<section class="pg night mid" style="--bg:var(--night)" data-deco="s">
-  <div class="couplet">नसीब हो तुझे<br>सारे जहाँ की खुशियाँ,<br><span class="c">बस यही एक, यही एक<br>तमन्ना है मेरी।</span></div>
-  <div class="sign">— हर्ष शुक्ला</div>
-  <div class="stats"><div><b>1</b>Flat</div><div><b>50</b>Lakhs</div><div><b>10</b>Foreign Trips</div><div><b>10</b>Million Followers</div></div>
-  <p class="hand soft" style="font-size:1.12rem;margin-top:34px">Sabka dhyan rakhti ho,<br>please thoda apna bhi dhyan rakha karo.</p>
-</section>
-<section class="pg mid" style="--bg:#ffe9b0" data-deco="m">
-  <span class="tag" style="background:#fff">Special note from me</span>
-  <h2>Juie, 2027<br><span class="c">tere naam.</span></h2>
-  <div class="shlok"><span>जन्मदिनमिदम् अयि प्रिय सखे,</span><span>शं तनोतु ते सर्वदा मुदम्।</span><span>प्रार्थयामहे भव शतायुषी,</span><span>ईश्वरः सदा त्वां च रक्षतु।</span><span>पुण्यकर्मणा कीर्तिमर्जय,</span><span>जीवनं तव भवतु सार्थकम्॥</span></div>
-</section>
-<section class="pg" style="--bg:var(--rose)" data-deco="c">
-  <div class="letter"><p>Juie, 2027 tere liye bahut achha ho. Narayan se meri prarthana hai ki aane wala birthday tumhare liye khoob dher saari khushiyan aur tarakki lekar aaye. Next birthday tak ek flat tera ho jaye.</p><p>Shri Narayan tujhe hamesha khush rakhein, aur unka aashirwad tere upar sadaiv bana rahe, Juie. Maa Saraswati ki kripa tere upar hamesha milti rahe.</p><p>Tujhe khoob dher saari mental peace mile, khoob dher saare paise mile, khoob saara foreign ghoomo, kai saare ghar khareedo, aur kai saari gaadiyan khareedo.</p><p class="big c" style="margin-top:22px">Ye birthday tujhe khoob dher saara success de aur khoob khushiyan lekar aaye.</p><div class="sign" style="color:var(--ink)">— Harsh</div></div>
-</section>
-<section class="pg photo-pg" style="--bg:var(--lilac)">
-  <div class="photo" style="--ar:43/54;--op:50% 60%"><img src="juie-cognizant.jpg" id="ph2" alt="Juie Cognizant mein" loading="lazy"><span class="pill" style="right:18px;bottom:112px;--r:4deg">Mehnat loading! ✨</span></div>
-  <div class="over"><span class="tag">Ab tak ka journey</span><h2>Ek chhota<br><span class="c">sa safar</span></h2>
-  <div class="map"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M7 62C14 62 18 14 25 14S35 62 42 62S52 14 59 14S69 62 76 62S86 14 93 14"/></svg><span style="left:7%;top:62%">Shegaon</span><span style="left:25%;top:14%">Amravati</span><span style="left:42%;top:62%">Buldhana</span><span style="left:59%;top:14%">Pune</span><span style="left:76%;top:62%">Cognizant</span><span style="left:93%;top:14%">Kaiser</span></div></div>
-</section>
-<section class="pg" style="--bg:var(--lilac)" data-deco="c">
-  <p style="margin:0">Shegaon mein padhai ki, Amravati mein graduation kiya, Buldhana mein bhi padhai ki, Pune se MBA kiya, aur Cognizant mein kai saal kaam kiya. Yeh safar chhota nahi, bahut mehnat aur growth se bhara hua hai.</p>
-  <p>Aur aaj Kaiser mein bhi tum khoob mehnat aur dedication ke saath kaam kar rahi ho. Tumne ye sab kuch apne dum par, akele aur apni mehnat se achieve kiya hai, Juie.</p>
-  <div class="quote big">Tumne apni life mein kaafi kuch achieve kiya hai, apni mehnat ke bal par. <span class="c">Proud of you, Juie!</span></div>
-  <p class="hand" style="font-size:1.22rem;margin-top:28px">Main jaan raha hoon, B.Ed ek degree karna tere jaan pe raha hai. Shuru kar diya hai to kar le 😂</p>
-</section>
-<section class="pg photo-pg" style="--bg:var(--mint)">
-  <div class="photo" style="--ar:43/54;--op:50% 45%"><img src="juie-shared-moment.jpg" id="ph3" alt="Juie aur Harsh" loading="lazy"><span class="pill" style="left:18px;top:26px">Foreign trip loading ✈️</span></div>
-  <div class="over"><span class="tag">Ek quality jo celebrate karni hai</span><h2>Golden <span class="c">Heart</span></h2>
-  <p>Tum logon ko notice karti ho, genuinely care karti ho, aur bina show-off ke help kar deti ho. Tumhari empathy tumhari sabse lovely qualities mein se ek hai.</p></div>
-</section>
-<section class="pg" style="--bg:var(--mint)" data-deco="c">
-  <p class="big" style="margin:0">Tumhari savings badhti rahein, prosperity hamesha saath rahe, aur tumhare apne flat ki keys jaldi tumhare haath mein aayein.</p>
-  <div class="cards"><div><i>💰</i><b>Save well</b><span>Har dream ke liye.</span></div><div><i>🌱</i><b>Grow more</b><span>Joy, courage aur prosperity mein.</span></div><div><i>🔑</i><b>Apna flat</b><span>Jaldi aur beautifully mile.</span></div></div>
-</section>
-<section class="pg photo-pg" style="--bg:var(--sky)">
-  <div class="photo" style="--ar:43/54;--op:50% 30%"><img src="juie-red-saree.jpg" id="ph4" alt="Juie laal saree mein" loading="lazy"><span class="pill" style="left:18px;top:26px">Maa Saraswati’s blessings 🎶</span></div>
-  <div class="over"><span class="tag">Tumhari voice ka dream</span><h2>Swar <span class="c">Kokila</span></h2>
-  <p><b>Juie Deshmukh</b> se <b>Swar Kokila</b> tak: five degrees down, PhD loading! Har Lane song retake, har try, aur woh sweet sa “Thank You” apni jagah ek chhoti si applause deserve karta hai.</p></div>
-</section>
-<section class="pg night" style="--bg:var(--night)" data-deco="l">
-  <p class="big" style="margin:0;font-size:1.62rem">Woh din jaldi aaye jab auditorium full ho, audience cheer kar rahi ho, aur autograph queue khatam hi na ho.</p>
-  <p class="hand c" style="font-size:1.55rem;margin-top:24px">Aur main bhi us line mein lagun, tere autograph ke liye. Bhagwan se yahi maangta hoon.</p>
-  <p class="soft" style="margin-top:28px">Bas aise hi gaati raho, seekhti raho, aur retakes ko bhi memorable banati raho.</p>
-  <p class="soft">Maa Saraswati tumhare har sur, har practice session aur musical journey ke har naye step ko bless karein. Agli birthday tak tum peeche mudkar dekho aur feel karo ki tumhari voice, confidence aur dream kitna aage aa gaya hai.</p>
-  <p><b>Patiently practice karo, freely gao, aur music ko tumhe aage le jaane do.</b> Indian followers loading 🇮🇳</p>
-</section>
-<section class="pg" style="--bg:#ffe08a" data-deco="c">
-  <span class="tag" style="background:#fff">Thodi si masti</span>
-  <h2 style="font-size:clamp(1.9rem,9.6vw,2.75rem);line-height:1.08">Khud ke liye frugal,<br><span class="c">sabke liye generous.</span></h2>
-  <p>1000 ka ticket 2000 mein sell karna? Business instincts: strong. Khud par spend karna? Abhi bhi under review.</p>
-  <div class="cards"><div><i>🌶️</i><b>Quick temper</b><span>Jaldi aa jaata hai, phir eventually chala bhi jaata hai.</span></div><div><i>🥹</i><b>Teary eyes</b><span>Soft heart, full feelings, aur ismein koi shame nahi.</span></div><div><i>🦁</i><b>Brave Sherni</b><span>Moment kitna bhi tough ho, tum usse face kar hi leti ho.</span></div></div>
-  <p class="hand" style="font-size:1.2rem;margin-top:24px">Aisi hi wonderfully human raho: thodi dramatic, bahut caring, aur apni soch se bhi zyada brave.</p>
-</section>
-<section class="pg mid" style="--bg:var(--rose)" data-deco="c">
-  <h2>Tumhare liye<br><span class="c">beautiful year ahead.</span></h2>
-  <button class="cake" id="cake"><span class="cake-art" aria-hidden="true"><i class="cn"></i><i class="cn"></i><i class="cn"></i><span class="tier t1"></span><span class="tier t2"></span><span class="plate"></span></span><span class="cake-text" id="cakeText" aria-live="polite">Aankhein band, ek wish maango, phir tap karo</span></button>
-  <p class="soft" style="margin-top:8px">Tumhare har din mein health, happiness, music, achhe log, useful savings, peaceful moments aur bina reason wali smiles bhari rahein.</p>
-</section>
-<section class="pg night mid" style="--bg:var(--coral);--soft:#fff" data-deco="w">
-  <p class="hand" style="font-size:1.2rem;margin:0">ॐ 🐘 Lord Ganesha ka aashirwad</p>
-  <p style="font:italic 600 1.32rem/1.5 var(--serif);text-wrap:balance">May you always have a resilient smile, and may Lord Ganesha always give you a reason to smile.</p>
-  <p>Happy Birthday to one of the most amazing people I’m lucky to have in my life! 🥳🎂✨</p>
-  <div class="finalline">तुम एक बहुत अच्छी इंसान हो, और मैं बहुत भाग्यशाली हूँ।</div>
-  <div class="sign" style="color:#fff;font-size:1.7rem;margin-top:20px">— हर्ष शुक्ला</div>
-  <button class="again" id="again">Phir se padho ↺</button>
-</section>
-</main>
-<script>
-const $=id=>document.getElementById(id),root=document.documentElement;
-/* decorations: seeded, so they land in the same place every time */
-document.querySelectorAll('[data-deco]').forEach((el,k)=>{
-  const t=el.dataset.deco;let s=k*97+13;const R=()=>(s=(s*16807)%2147483647)/2147483647;let o='';
-  const W=430,H=932;
-  if(t==='c'||t==='w'){const cs=t==='w'?['#fff','#ffd05c','#ffb3a3']:['#f4664f','#ffb400','#4cc9a0','#9b7dff','#4db4e8'];
-    for(let i=0;i<34;i++){const top=i%2,x=R()*W,y=top?R()*R()*150:H-R()*R()*130,c=cs[i%cs.length],a=R()*180;o+=i%3?`<rect x="${x}" y="${y}" width="7" height="13" rx="2" fill="${c}" transform="rotate(${a} ${x} ${y})"/>`:`<circle cx="${x}" cy="${y}" r="4.5" fill="${c}"/>`}}
-  if(t==='s'||t==='l'){for(let i=0;i<76;i++){const b=i%4,x=b<2?R()*W:b===2?R()*20:W-R()*20,y=b===0?R()*140:b===1?H-R()*120:R()*H;o+=`<circle cx="${x}" cy="${y}" r="${.6+R()*1.5}" fill="#fff" opacity="${.25+R()*.6}"/>`}}
-  if(t==='l')o='<defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd05c" stop-opacity=".2"/><stop offset="1" stop-color="#ffd05c" stop-opacity="0"/></linearGradient></defs><path d="M60 -20L-90 760H330Z" fill="url(#lg)"/><path d="M370 -20L110 760H540Z" fill="url(#lg)"/>'+o;
-  if(t==='m'){for(let r=0;r<3;r++)for(let i=0;i<24;i++)o+=`<ellipse cx="215" cy="${466-150-r*78}" rx="${15+r*7}" ry="${44+r*8}" fill="none" stroke="#f4a93a" stroke-opacity="${.34-r*.08}" stroke-width="1.6" transform="rotate(${i*15+r*7.5} 215 466)"/>`}
-  el.insertAdjacentHTML('afterbegin',`<svg class="deco" aria-hidden="true" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice">${o}</svg>`)});
-const burst=n=>{for(let i=0;i<n;i++){const e=document.createElement('i');e.className='conf';e.style.left=Math.random()*100+'vw';e.style.background=['#f4664f','#ffd05c','#7fdcbb','#b9a3ff','#7cc8ee','#fff'][i%6];e.style.setProperty('--x',(Math.random()-.5)*180+'px');e.style.animationDelay=Math.random()*.5+'s';document.body.append(e);setTimeout(()=>e.remove(),2600)}};
-if('scrollRestoration'in history)history.scrollRestoration='manual';
-$('cover').onclick=()=>{if($('cover').classList.contains('open'))return;$('cover').classList.add('open');root.classList.remove('locked');setTimeout(()=>burst(80),250)};
-const cn=[...document.querySelectorAll('.cn')],hint=$('cakeText').textContent;let blown=false;
-$('cake').onclick=()=>{if(blown)return;blown=true;cn.forEach((c,i)=>setTimeout(()=>c.classList.add('out'),i*260));setTimeout(()=>{$('cakeText').textContent='Ab ye wish zaroor poori hogi ✨';burst(90)},850)};
-$('again').onclick=()=>{scrollTo({top:0});blown=false;cn.forEach(c=>c.classList.remove('out'));$('cakeText').textContent=hint};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
-document.querySelectorAll('.pg>:not(.photo):not(.deco):not(.over),.over>*').forEach(e=>{e.classList.add('rv');io.observe(e)});
-addEventListener('scroll',()=>{$('bar').style.transform=`scaleX(${scrollY/(root.scrollHeight-innerHeight)})`},{passive:true});
-</script>
+  <button class="cover" id="cover" aria-label="Gift kholo">
+    <span class="gift" aria-hidden="true"><span class="gift-box"></span><span class="gift-lid"></span></span>
+    <span class="cover-title">Juie, ye<br><span class="accent">tumhare liye.</span></span>
+    <span class="cover-hint">Tap karke gift kholo ✨</span>
+  </button>
+  <div class="site">
+    <header class="topbar"><div class="brand"><span class="brand-mark">✦</span><span>Lady Don - Deshmukh Ji</span></div></header>
+    <nav class="dots" aria-label="Birthday pages">
+      <button class="dot active" data-target="page-1" aria-label="Opening page"></button><button class="dot" data-target="page-2" aria-label="Special note page"></button><button class="dot" data-target="page-3" aria-label="Pandit Ji page"></button><button class="dot" data-target="page-4" aria-label="Golden Heart page"></button><button class="dot" data-target="page-5" aria-label="Swar Kokila page"></button><button class="dot" data-target="page-6" aria-label="Masti page"></button><button class="dot" data-target="page-7" aria-label="Final page"></button>
+    </nav>
+    <main>
+      <section class="page hero" id="page-1">
+        <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+        <div class="page-inner"><div class="eyebrow">1 Flat · 50 Lakhs · 10 Foreign Trips · 10 Million Followers</div><h1>Happy<br><span class="accent">Birthday,</span><br>Juie!</h1><div class="portrait-wrap"><img class="portrait" src="juie.jpg" alt="Juie smiling in a mint-green and red saree" /></div><p class="lede">Narayan tumhe hamesha khush, healthy aur smiling rakhein. 2027 tumhare liye dher saari happiness, peace aur celebration lekar aaye.</p><div class="hero-card"><div class="couplet">नसीब हो तुझे सारे जहाँ की खुशियाँ,<br>बस यही एक, यही एक तमन्ना है मेरी।</div><div class="sign">— हर्ष शुक्ला</div></div><button class="next" data-next="page-2">Birthday pages kholo <span>↓</span></button><div class="note">Warm wishes, thodi si masti, aur bahut saari cheer ke saath.</div><div class="photo-credit">Note: Sabka dhyan rakhti ho, please thoda apna bhi dhyan rakha karo.</div></div>
+        <div class="page-footer">01 / 07</div>
+      </section>
+      <section class="page band" id="page-2"><div class="page-inner"><div style="text-align:center"><span class="kicker">Special Note From Me</span><h2>Juie, 2027<br><span class="accent">tere naam.</span></h2></div><div class="sanskrit">जन्मदिनमिदम् अयि प्रिय सखे,<br class="phone-br"> शं तनोतु ते सर्वदा मुदम्।<br>प्रार्थयामहे भव शतायुषी,<br class="phone-br"> ईश्वरः सदा त्वां च रक्षतु।<br>पुण्यकर्मणा कीर्तिमर्जय,<br class="phone-br"> जीवनं तव भवतु सार्थकम्॥</div><div class="hero-card" style="max-width:680px"><p style="color:var(--ink);font-size:1.18rem">Juie, 2027 tere liye bahut achha ho. Narayan se meri prarthana hai ki aane wala birthday tumhare liye khoob dher saari khushiyan aur tarakki lekar aaye. Next birthday tak ek flat tera ho jaye.</p><p style="color:var(--ink);font-size:1.18rem">Shri Narayan tujhe hamesha khush rakhein, aur unka aashirwad tere upar sadaiv bana rahe, Juie. Maa Saraswati ki kripa tere upar hamesha milti rahe.</p><p style="color:var(--ink);font-size:1.18rem">Tujhe khoob dher saari mental peace mile, khoob dher saare paise mile, khoob saara foreign ghoomo, kai saare ghar khareedo, aur kai saari gaadiyan khareedo.</p><p class="quote">Ye birthday tujhe khoob dher saara success de aur khoob khushiyan lekar aaye.</p><div class="sign">— Harsh</div></div><div style="text-align:center"><button class="next" data-next="page-3">Aage padho <span>↓</span></button></div></div><div class="page-footer">02 / 07</div></section>
+      <section class="page band" id="page-3"><div class="page-inner split"><div><span class="kicker">Ab tak ka journey</span><h2>Ek chhota<br><span class="accent">sa safar</span></h2><div class="journey-card"><span class="journey-label">Chhota sa safar · route map</span><div class="route-map" aria-label="Journey from Shegaon to Kaiser"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M9 66 C15 66 19 24 26 24 S36 66 43 66 S53 24 60 24 S70 66 77 66 S85 24 91 24" /></svg><div class="route-stop s1"><span>Shegaon</span></div><div class="route-stop s2"><span>Amravati</span></div><div class="route-stop s3"><span>Buldhana</span></div><div class="route-stop s4"><span>Pune</span></div><div class="route-stop s5"><span>Cognizant</span></div><div class="route-stop s6"><span>Kaiser</span></div></div></div><p>Shegaon mein padhai ki, Amravati mein graduation kiya, Buldhana mein bhi padhai ki, Pune se MBA kiya, aur Cognizant mein kai saal kaam kiya. Yeh safar chhota nahi, bahut mehnat aur growth se bhara hua hai.</p><p>Aur aaj Kaiser mein bhi tum khoob mehnat aur dedication ke saath kaam kar rahi ho. Tumne ye sab kuch apne dum par, akele aur apni mehnat se achieve kiya hai, Juie.</p><p class="quote">Tumne apni life mein kaafi kuch achieve kiya hai—apni mehnat ke bal par. Proud of you, Juie!</p><p class="quote">Main jaan raha hoon, B.Ed ek degree karna tere jaan pe raha hai. Shuru kar diya hai to kar le 😂</p></div><div class="illustration lilac"><div class="photo-card"><img src="juie-cognizant.jpg" alt="Juie at Cognizant" /></div><div class="art-sticker sticker-a">Mehnat loading!</div><div class="art-sticker sticker-b">Keep going ✨</div></div></div><div class="page-footer">03 / 07</div></section>
+      <section class="page" id="page-4"><div class="page-inner split"><div class="illustration golden-photos"><div class="photo-card tilt"><img src="juie-shared-moment.jpg" alt="Juie smiling with a friend outdoors" /></div><div class="art-sticker sticker-a">Golden heart</div><div class="art-sticker sticker-b">Foreign trip loading ✈️</div></div><div><span class="kicker">Ek quality jo celebrate karni hai</span><h2>Golden<br><span class="accent">Heart</span></h2><p>Tum logon ko notice karti ho, genuinely care karti ho, aur bina show-off ke help kar deti ho. Tumhari empathy tumhari sabse lovely qualities mein se ek hai.</p><p>Tumhari savings badhti rahein, prosperity hamesha saath rahe, aur tumhare apne flat ki keys jaldi tumhare haath mein aayein.</p><div class="wish-grid"><div class="wish"><strong>Save well</strong><span>Har dream ke liye.</span></div><div class="wish"><strong>Grow more</strong><span>Joy, courage aur prosperity mein.</span></div><div class="wish"><strong>Apna flat</strong><span>Jaldi aur beautifully mile.</span></div></div></div></div><div class="page-footer">04 / 07</div></section>
+      <section class="page band" id="page-5"><div class="page-inner split"><div><span class="kicker">Tumhari voice ka dream</span><h2>Swar<br><span class="accent">Kokila</span></h2><p><strong>Juie Deshmukh</strong> se <strong>Swar Kokila</strong> tak—five degrees down, PhD loading! Har Lane song retake, har try, aur woh sweet sa “Thank You” apni jagah ek chhoti si applause deserve karta hai.</p><p class="quote">Woh din jaldi aaye jab auditorium full ho, audience cheer kar rahi ho, aur autograph queue khatam hi na ho. Aur main bhi us line mein lagun, tere autograph ke liye. Bhagwan se yahi maangta hoon.</p><p>Bas aise hi gaati raho, seekhti raho, aur retakes ko bhi memorable banati raho.</p><p>Maa Saraswati tumhare har sur, har practice session aur musical journey ke har naye step ko bless karein. Agli birthday tak tum peeche mudkar dekho aur feel karo ki tumhari voice, confidence aur dream kitna aage aa gaya hai.</p><p class="quote">Patiently practice karo, freely gao, aur music ko tumhe aage le jaane do.</p><button class="next" data-next="page-6">Aage chalo <span>→</span></button></div><div class="illustration blue"><div class="music-photo-wrap"><img src="juie-red-saree.jpg" alt="Juie in a red saree" /><span class="music-note">♫</span></div><div class="art-sticker sticker-a">Maa Saraswati’s blessings</div><div class="art-sticker sticker-b">Indian followers loading 🇮🇳</div></div></div><div class="page-footer">05 / 07</div></section>
+      <section class="page masti" id="page-6"><div class="page-inner"><div style="text-align:center"><span class="kicker">Thodi si masti</span><h2>Khud ke liye frugal,<br><span class="accent">sabke liye generous.</span></h2><p class="lede">1000 ka ticket 2000 mein sell karna? Business instincts: strong. Khud par spend karna? Abhi bhi under review.</p></div><div class="wish-grid" style="margin-top:34px"><div class="wish"><strong>Quick temper</strong><span>Jaldi aa jaata hai, phir eventually chala bhi jaata hai.</span></div><div class="wish"><strong>Teary eyes</strong><span>Soft heart, full feelings—aur ismein koi shame nahi.</span></div><div class="wish"><strong>Brave Sherni</strong><span>Moment kitna bhi tough ho, tum usse face kar hi leti ho.</span></div></div><p class="quote" style="max-width:560px;margin:32px auto">Aisi hi wonderfully human raho—thodi dramatic, bahut caring, aur apni soch se bhi zyada brave.</p><div style="text-align:center"><button class="next" data-next="page-7">Last birthday wish <span>↓</span></button></div></div><div class="page-footer">06 / 07</div></section>
+      <section class="page final" id="page-7"><div class="page-inner"><div class="eyebrow">Aur ab, grand finale</div><h2>Tumhare liye<br><span class="accent">beautiful year ahead.</span></h2><p class="lede">Tumhare har din mein health, happiness, music, achhe log, useful savings, peaceful moments aur bina reason wali smiles bhari rahein.</p><button class="cake" id="cake"><span class="cake-art" aria-hidden="true"><i class="candle"></i><i class="candle"></i><i class="candle"></i><span class="tier top"></span><span class="tier base"></span><span class="plate"></span></span><span class="cake-text" id="cakeText" aria-live="polite">Aankhein band, ek wish maango, phir tap karo 🎂</span></button><div class="ganesha-badge">ॐ 🐘 &nbsp; Lord Ganesha ka aashirwad</div><div class="hero-card"><div class="couplet">May you always have a resilient smile, <br class="wide-br">and may Lord Ganesha always give you <br class="wide-br">a reason to smile.</div><div class="sign">Happy Birthday, Juie! 🎂</div></div><div class="signature">Lots of warm wishes,<br>हर्ष शुक्ला</div><div class="received-card"><span class="received-label">Harsh ki taraf se ek birthday wish</span><p>Happy Birthday to one of the most amazing people I’m lucky to have in my life! 🥳🎂✨✨</p><p class="last-line">तुम एक बहुत अच्छी इंसान हो,<br>और मैं बहुत भाग्यशाली हूँ।</p></div><button class="next" id="againBtn">Phir se padho ↺</button></div><div class="page-footer">07 / 07</div></section>
+    </main>
+  </div>
+  <script>
+    const pages = [...document.querySelectorAll('.page')];
+    const dots = [...document.querySelectorAll('.dot')];
+    const go = id => document.getElementById(id)?.scrollIntoView({behavior:'smooth', block:'start'});
+    document.querySelectorAll('[data-next]').forEach(btn => btn.addEventListener('click', () => { go(btn.dataset.next); burst(); }));
+    dots.forEach(dot => dot.addEventListener('click', () => go(dot.dataset.target)));
+    const cake = document.getElementById('cake'), cakeText = document.getElementById('cakeText'), candles = [...cake.querySelectorAll('.candle')], cakeHint = cakeText.textContent;
+    let blown = false;
+    cake.addEventListener('click', () => { if (blown) return; blown = true; candles.forEach((c,i) => setTimeout(() => c.classList.add('out'), i*260)); setTimeout(() => { cakeText.textContent = 'Ab ye wish zaroor poori hogi ✨'; burst(70); }, 850); });
+    document.getElementById('againBtn').addEventListener('click', () => { go('page-1'); blown = false; candles.forEach(c => c.classList.remove('out')); cakeText.textContent = cakeHint; });
+    const cover = document.getElementById('cover'), root = document.documentElement;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    root.classList.add('locked');
+    cover.addEventListener('click', () => { if (cover.classList.contains('open')) return; cover.classList.add('open'); root.classList.remove('locked'); setTimeout(() => burst(60), 250); });
+    const reveals = document.querySelectorAll('.eyebrow,.kicker,h1,h2,.portrait-wrap,.lede,.sanskrit,.hero-card,.illustration,.journey-card,.split p,.wish,.masti .quote,.cake,.signature,.received-card');
+    const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); seen.unobserve(e.target); } }), {rootMargin:'0px 0px -6% 0px'});
+    reveals.forEach(el => { el.classList.add('reveal'); seen.observe(el); });
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { const i = pages.indexOf(entry.target); dots.forEach((d,n) => d.classList.toggle('active', n === i)); } }), {rootMargin:'-45% 0px -54% 0px'});
+    pages.forEach(p => observer.observe(p));
+    function burst(count=24){ for(let i=0;i<count;i++){ const el=document.createElement('i'); el.className='confetti'; el.style.left=(Math.random()*100)+'vw'; el.style.background=['#f66d58','#ffd56a','#a9e5d1','#d9ccff','#9ed9f2'][i%5]; el.style.setProperty('--x',((Math.random()-.5)*180)+'px'); el.style.animationDelay=(Math.random()*.28)+'s'; document.body.appendChild(el); setTimeout(()=>el.remove(),1900); } }
+  </script>
 </body>
 </html>
